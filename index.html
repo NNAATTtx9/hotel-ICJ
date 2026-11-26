@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WebWanderer POC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- the two dropdowns -->
+  <header>
+    <label>Sort by
+      <select id="sort">
+        <option value="distance">Distance</option>
+        <option value="price">Price</option>
+        <option value="rating">Rating</option>
+      </select>
+    </label>
+    <label>Select currency
+      <select id="currency"></select>
+    </label>
+  </header>
+
+  <hr>
+  <h2>Hotels in <span id="city"></span></h2>
+
+  <!-- JS puts the 5 hotel cards in here -->
+  <div id="hotels"></div>
+
+  <footer>©2025 WSS POC</footer>
+
+  <!-- the popup (this is the "..." on the slide) -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <button id="close" class="close">✕</button>
+      <div id="rating-anim"></div>
+      <div id="reviews"></div>
+    </div>
+  </div>
+
+  <!-- ?v=2 makes the browser load the new app.js instead of an old cached copy -->
+  <script src="app.js?v=2"></script>
+</body>
+</html>
